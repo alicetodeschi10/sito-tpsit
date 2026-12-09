@@ -8,89 +8,105 @@
 </head>
 
 <body>
-    
+    <header>
+        <p>Alternative Pop</p>
+    </header>
+
     <nav>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="storia.html">Storia e Artisti</a></li>
-            <li><a href="tabella.html">Canzoni più famose dell'alt pop</a></li>
-            <li><a href="discografia.html">Discografia Billie Eilish</a></li>
+            <li><a href="discografia.html">Discografia di Billie Eilish</a></li>
             <li><a href="contatti.html">Contatti e Newsletter</a></li>
         </ul>
     </nav>
 
-    <h1>Contatti e Newsletter Alternative Pop</h1>
-    <p>Compila il modulo sottostante per iscriverti alla newsletter settimanale, chiedere informazioni o proporre un nuovo artista da inserire nel sito.</p>
+    <main>
+        <h1>Contatti e Newsletter Alternative Pop</h1>
+        <p>Compila il modulo sottostante per iscriverti alla newsletter settimanale, chiedere informazioni o proporre un nuovo artista da inserire nel sito.</p>
 
-    
-    <form>
-        
-        <fieldset>
-            <legend>I tuoi dati</legend>
+        <section>
+            <h2>Modulo di contatto e preferenze</h2>
+            <article>
+                <h3>Compila i campi richiesti</h3>
+                <form>
+                    <fieldset>
+                        <legend>I tuoi dati</legend>
 
-            <p>
-                <label for="nome">Nome e Cognome:</label>
-                <input type="text" id="nome" name="nome" required>
-            </p>
+                        <p>
+                            <label for="nome">Nome e Cognome:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </p>
 
-            <p>
-                <label for="email">Indirizzo Email:</label>
-                <input type="email" id="email" name="email" required>
-            </p>
+                        <p>
+                            <label for="email">Indirizzo Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </p>
 
-            <p>
-                <label for="eta">Età (dai 13 ai 99 anni):</label>
-                <input type="number" id="eta" name="eta" min="13" max="99">
-            </p>
+                        <p>
+                            <label for="eta">Età (dai 13 ai 99 anni):</label>
+                            <input type="number" id="eta" name="eta" min="13" max="99">
+                        </p>
 
-            <p>
-                <label for="data-nascita">Data di nascita:</label>
-                <input type="date" id="data-nascita" name="data-nascita">
-            </p>
-        </fieldset>
+                        <p>
+                            <label for="data-nascita">Data di nascita:</label>
+                            <input type="date" id="data-nascita" name="data-nascita">
+                        </p>
+                    </fieldset>
 
-        
-        <fieldset>
-            <legend>Richiesta e Preferenze Musicali</legend>
+                    <fieldset>
+                        <legend>Richiesta e Preferenze Musicali</legend>
 
-            <p>Motivo del contatto:</p>
-            <p>
-                <input type="radio" id="motivo-info" name="motivo" value="informazioni" checked>
-                <label for="motivo-info">Richiesta di informazioni</label><br>
+                        <p>Motivo del contatto:</p>
+                        <p>
+                            <input type="radio" id="motivo-info" name="motivo" value="informazioni" checked>
+                            <label for="motivo-info">Richiesta di informazioni</label><br>
 
-                <input type="radio" id="motivo-newsletter" name="motivo" value="newsletter">
-                <label for="motivo-newsletter">Iscrizione alla newsletter</label><br>
+                            <input type="radio" id="motivo-newsletter" name="motivo" value="newsletter">
+                            <label for="motivo-newsletter">Iscrizione alla newsletter</label><br>
 
-                <input type="radio" id="motivo-proposta" name="motivo" value="proposta">
-                <label for="motivo-proposta">Proposta di un artista o album</label>
-            </p>
+                            <input type="radio" id="motivo-proposta" name="motivo" value="proposta">
+                            <label for="motivo-proposta">Proposta di un artista o album</label>
+                        </p>
 
-            <p>
-                <label for="sottogenere">Sottogenere Alternative Pop preferito:</label>
-                <select id="sottogenere" name="sottogenere">
-                    <option value="synth-pop">Synth-Pop e Elettro-Pop</option>
-                    <option value="dream-pop">Dream Pop e Indie Pop</option>
-                    <option value="bedroom-pop">Bedroom Pop</option>
-                    <option value="art-pop">Art Pop e Chamber Pop</option>
-                </select>
-            </p>
+                        <p>
+                            <label for="sottogenere">Sottogenere Alternative Pop preferito:</label>
+                            <select id="sottogenere" name="sottogenere">
+                                <option value="synth-pop">Synth-Pop e Elettro-Pop</option>
+                                <option value="dream-pop">Dream Pop e Indie Pop</option>
+                                <option value="bedroom-pop">Bedroom Pop</option>
+                                <option value="art-pop">Art Pop e Chamber Pop</option>
+                            </select>
+                        </p>
 
-            <p>
-                <label for="messaggio">Il tuo messaggio o la tua proposta musicale:</label><br>
-                <textarea id="messaggio" name="messaggio" rows="5" cols="45"></textarea>
-            </p>
+                        <p>
+                            <label for="messaggio">Il tuo messaggio o la tua proposta musicale:</label><br>
+                            <textarea id="messaggio" name="messaggio" rows="5" cols="45"></textarea>
+                        </p>
 
-            <p>
-                <input type="checkbox" id="consenso" name="consenso" required>
-                <label for="consenso">Acconsento a ricevere aggiornamenti e confermo di aver letto l'informativa.</label>
-            </p>
-        </fieldset>
+                        <p>
+                            <input type="checkbox" id="consenso" name="consenso" required>
+                            <label for="consenso">Acconsento a ricevere aggiornamenti e confermo di aver letto l'informativa.</label>
+                        </p>
+                    </fieldset>
 
-        <p>
-            <button type="submit">Invia richiesta</button>
-            <button type="reset">Cancella tutto</button>
-        </p>
-    </form>
+                    <p>
+                        <button type="submit">Invia richiesta</button>
+                        <button type="reset">Cancella tutto</button>
+                    </p>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <aside>
+        <h2>Nota sull'invio del modulo</h2>
+        <p>In questo modulo didattico l'elemento <code>form</code> non ha l'attributo <code>action</code> e non invia dati a un server esterno.</p>
+    </aside>
+
+    <footer>
+        <p>Sito dedicato all'Alternative Pop</p>
+    </footer>
 
 </body>
 
